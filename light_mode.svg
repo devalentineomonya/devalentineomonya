@@ -715,7 +715,7 @@
 <text x="739.6" y="71.0" fill="#24292f" textLength="156.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">EndeavourOS, Windows</text>
 <text x="443.2" y="90.5" fill="#b0470d" textLength="54.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Uptime:</text>
 <text x="497.8" y="90.5" fill="#afb8c1" textLength="202.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> ........................ </text>
-<text x="700.6" y="90.5" fill="#24292f" textLength="195.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3 years, 1 month, 28 days</text>
+<text x="700.6" y="90.5" fill="#24292f" textLength="195.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3 years, 1 month, 29 days</text>
 <text x="443.2" y="110.0" fill="#b0470d" textLength="39.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Host:</text>
 <text x="482.2" y="110.0" fill="#afb8c1" textLength="218.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> .......................... </text>
 <text x="700.6" y="110.0" fill="#24292f" textLength="195.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Kirinyaga University, CSK</text>
@@ -774,10 +774,10 @@
 <text x="786.4" y="480.5" fill="#afb8c1" textLength="93.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> .......... </text>
 <text x="880.0" y="480.5" fill="#24292f" textLength="15.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">86</text>
 <text x="443.2" y="500.0" fill="#b0470d" textLength="117.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Lines of Code: </text>
-<text x="560.2" y="500.0" fill="#24292f" textLength="70.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">5,682,748</text>
+<text x="560.2" y="500.0" fill="#24292f" textLength="70.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">5,686,324</text>
 <text x="630.4" y="500.0" fill="#afb8c1" textLength="23.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> ( </text>
-<text x="653.8" y="500.0" fill="#1a7f37" textLength="93.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">13,222,993++</text>
+<text x="653.8" y="500.0" fill="#1a7f37" textLength="93.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">13,230,574++</text>
 <text x="747.4" y="500.0" fill="#afb8c1" textLength="15.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">, </text>
-<text x="763.0" y="500.0" fill="#cf222e" textLength="85.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">7,540,245--</text>
+<text x="763.0" y="500.0" fill="#cf222e" textLength="85.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">7,544,250--</text>
 <text x="848.8" y="500.0" fill="#afb8c1" textLength="15.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> )</text>
 </svg>
